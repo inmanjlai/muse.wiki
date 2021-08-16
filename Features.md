@@ -3,6 +3,8 @@
 ## MVP Features:
 ### Questions
 > * The ability to ask a question
+
+### Answer
 > * The ability to answer a question
 > * The ability to comment on an answer
 
