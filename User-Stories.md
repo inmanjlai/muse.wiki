@@ -76,10 +76,39 @@
 ### Update Answer
 > * When I'm logged in, I would like to be able to edit answer that belongs to me
 > * * When I'm on the '/questions/:questionId/answer' 
-> * * * I would like to have the ability to edit answer, edit details and tags 
+> * * * I would like to have the ability to edit answer
 
+### Delete Answer
+> * When I'm logged in, I would like to be able to delete answer that belongs to me
+> * * When I'm on the '/questions/:questionId/answer/:aId' 
+> * * * I would like to have the ability to delete answer
 
+### Create Comment
+> * When I'm logged in, I would like to be able to create comment
+> * * When I'm on '/question/:questionId/answer' 
+> * * * I would like to submit an comment
+
+### View Comment
+> * When I'm logged in, I would like to be able to view comment to a questions that has been asked
+> * * When i'm on '/question/:questionId/answer'
+> * * I can view an answers, upvote, downvote, comments
+
+### Update Comment
+> * When I'm logged in, I would like to be able to edit comment that belongs to me
+> * * When I'm on the '/questions/:questionId/answer' 
+> * * * I would like to have the ability to edit comment
+
+### Delete Comment
+> * When I'm logged in, I would like to be able to delete comment that belongs to me
+> * * When I'm on the '/questions/:questionId/answer/:aId' 
+> * * * I would like to have the ability to delete comment
  
+
+## Tags
+
+### Add a Tag
+> * When i'm logged in, I would like to be able to add a tag to my question
+> * * When i'm on the '/tag'
 
 
 
