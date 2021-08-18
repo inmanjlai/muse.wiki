@@ -110,5 +110,10 @@
 > * When i'm logged in, I would like to be able to add a tag to my question
 > * * When i'm on the '/tag'
 
+### Update a Tag
+
+### Delete a Tag
+
+
 
 
