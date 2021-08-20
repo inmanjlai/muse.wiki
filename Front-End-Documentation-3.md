@@ -12,7 +12,7 @@ This page allows you to register a new account using a form
 ## `/`
 This page display the ten most popular questions from this week. There is a navbar that allows you to search for questions based on title/tags, allows you to log in and out and ask a question.
 * `GET /`
-* `POST /login`
+* `GET/login`
 * `POST /logout`
 * `GET /questions`
 
