@@ -1,1 +1,1 @@
-TBD
+![Database Schema](https://imgur.com/a/4BlElxh)
